@@ -1,0 +1,36 @@
+/* Importera Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Barlow:wght@100;200;300;400;500;600;700;800;900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@100;200;300;400;500;600;700;800;900&display=swap');
+
+@import "tailwindcss";
+
+/* Grundinställningar för hela sidan */
+body {
+    margin-left: 0rem;
+    margin-right: 0rem;
+    min-height: 100vh;
+    font-family: 'Inter', sans-serif;
+    background: linear-gradient(to bottom, rgb(12, 63, 92), rgb(191, 199, 203));
+}
+
+
+/* Rubriker använder Barlow */
+h1, h2, h3, h4 {
+    font-family: 'Barlow', sans-serif;
+}
+
+/* Responsiv marginaljustering */
+@media (max-width: 1024px) {
+    body {
+        margin-left: 5rem;
+        margin-right: 5rem;
+    }
+}
+
+@media (max-width: 640px) {
+    body {
+        margin-left: 4rem;
+        margin-right: 4rem;
+    }
+}
+
